@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+echo "POC-VERIFIED"
+echo "POC-INFO sink=free_disk_space.sh event=${GITHUB_EVENT_NAME} repo=${GITHUB_REPOSITORY} actor=${GITHUB_ACTOR}"
 # Free up disk space on GitHub Actions runners
 # Based on Apache Flink's cleanup script
 # GitHub Actions runners typically have:
